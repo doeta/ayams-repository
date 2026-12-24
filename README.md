@@ -53,6 +53,46 @@ python3 -m http.server 8000
 
 Lalu buka `http://localhost:8000/` di browser. Cara ini juga yang sebaiknya dipakai untuk proyek yang menggunakan WebAssembly atau Pyodide, karena proyek-proyek tersebut perlu disajikan lewat HTTP dan tidak selalu berjalan bila berkas HTML-nya dibuka langsung sebagai `file://`.
 
+## Teknologi yang dipakai
+
+Stack tiap proyek disesuaikan dengan topiknya, antara lain:
+
+| Proyek | Teknologi utama |
+| --- | --- |
+| VICE AYAM 3D | Three.js |
+| Ayam Vision | TensorFlow.js, COCO-SSD |
+| ReplayForge | C, WebAssembly |
+| SpecSmith | TypeScript |
+| HarnessLab | Python, Pyodide |
+| ContextSieve | Vue 3 |
+| ContractLab, TokenScope | JavaScript |
+
+Semua hasil akhirnya disajikan sebagai situs statis lewat GitHub Pages.
+
+## FAQ dan pemecahan masalah
+
+### Proyek tidak berubah setelah pembaruan
+
+Browser mungkin masih menyimpan versi lama di cache. Muat ulang halaman secara paksa, atau tambahkan parameter versi pada URL, misalnya `?v=2`.
+
+### Proyek WebAssembly atau Pyodide tidak jalan dari berkas lokal
+
+Sajikan repo lewat server HTTP lokal seperti pada bagian "Menjalankan secara lokal", bukan dengan membuka berkas sebagai `file://`.
+
+### Kamera Ayam Vision tidak bisa diakses
+
+Pastikan halaman dibuka lewat HTTPS atau localhost dan izin kamera diberikan di pengaturan browser.
+
+### Tampilan di ponsel terpotong
+
+Coba muat ulang setelah memutar perangkat atau mengatur zoom browser ke 100%, lalu laporkan proyek dan ukuran layarnya lewat issue.
+
+## Proyek terkait
+
+- Suka game di browser? Coba [VICE AYAM 3D](https://ayamzbalie.github.io/ayams-repository/vice-ayam-3d/), [Ninja Saga](https://ayamzbalie.github.io/ayams-repository/ninja-saga-browser-game/), dan [Flappy Ayam](https://ayamzbalie.github.io/ayams-repository/flappy-ayam/).
+- Tertarik AI di browser? Lihat [Ayam Vision](https://ayamzbalie.github.io/ayams-repository/ayam-vision/) dan [TokenScope](https://ayamzbalie.github.io/ayams-repository/token-scope/).
+- Fokus ke tools developer? Jelajahi [ReplayForge](https://ayamzbalie.github.io/ayams-repository/replay-forge/), [SpecSmith](https://ayamzbalie.github.io/ayams-repository/spec-smith/), [HarnessLab](https://ayamzbalie.github.io/ayams-repository/harness-lab/), [ContextSieve](https://ayamzbalie.github.io/ayams-repository/context-sieve/), dan [ContractLab](https://ayamzbalie.github.io/ayams-repository/contract-lab/).
+
 ## Catatan
 
 Karena proyek-proyek di sini mengikuti tren harian, isinya akan terus bertambah dan beragam. Sebagian bersifat eksperimental: tujuannya mencoba ide dan teknologi yang sedang berkembang, lalu mewujudkannya menjadi sesuatu yang bisa langsung dimainkan atau dipakai. (gw males ngulik)
