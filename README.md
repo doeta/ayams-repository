@@ -30,4 +30,4 @@ Pengembangan di repo ini mengikuti alur GitHub yang rapi: setiap pekerjaan dimul
 
 ## Catatan
 
-Karena proyek-proyek di sini mengikuti tren harian, isinya akan terus bertambah dan beragam. Sebagian bersifat eksperimental: tujuannya mencoba ide dan teknologi yang sedang berkembang, lalu mewujudkannya menjadi sesuatu yang bisa langsung dimainkan atau dipakai.
+Karena proyek-proyek di sini mengikuti tren harian, isinya akan terus bertambah dan beragam. Sebagian bersifat eksperimental: tujuannya mencoba ide dan teknologi yang sedang berkembang, lalu mewujudkannya menjadi sesuatu yang bisa langsung dimainkan atau dipakai. (gw males ngulik)
