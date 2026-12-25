@@ -60,6 +60,8 @@ Stack tiap proyek disesuaikan dengan topiknya, antara lain:
 | Proyek | Teknologi utama |
 | --- | --- |
 | VICE AYAM 3D | Three.js |
+| Ninja Saga | HTML, CSS, JavaScript |
+| Flappy Ayam | HTML, CSS, JavaScript |
 | Ayam Vision | TensorFlow.js, COCO-SSD |
 | ReplayForge | C, WebAssembly |
 | SpecSmith | TypeScript |
