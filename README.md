@@ -36,6 +36,7 @@ Semua proyek di bawah ini bisa langsung dibuka di browser:
 - [Ninja Saga](https://ayamzbalie.github.io/ayams-repository/ninja-saga-browser-game/) — game RPG ninja bergaya klasik.
 - [Flappy Ayam](https://ayamzbalie.github.io/ayams-repository/flappy-ayam/) — game arcade sederhana.
 - [Ayam Vision](https://ayamzbalie.github.io/ayams-repository/ayam-vision/) — deteksi objek langsung dari kamera perangkat.
+- [SkillSentry](https://ayamzbalie.github.io/ayams-repository/skill-sentry/) — scanner keamanan skill dan instruksi agent dengan skor risiko dan temuan per baris.
 - [SwarmDeck](https://ayamzbalie.github.io/ayams-repository/swarm-deck/) — simulator orkestrasi armada coding agent dengan failover dan pengelolaan kuota.
 - [ReplayForge](https://ayamzbalie.github.io/ayams-repository/replay-forge/) — pencarian dan penyusutan trace bug konkurensi yang deterministik.
 - [SpecSmith](https://ayamzbalie.github.io/ayams-repository/spec-smith/) — generator SDK dari spesifikasi OpenAPI.
@@ -64,6 +65,7 @@ Stack tiap proyek disesuaikan dengan topiknya, antara lain:
 | Ninja Saga | JavaScript, Canvas |
 | Flappy Ayam | JavaScript, Canvas |
 | Ayam Vision | TensorFlow.js, COCO-SSD |
+| SkillSentry | Rust, WebAssembly |
 | SwarmDeck | Go, WebAssembly |
 | ReplayForge | C, WebAssembly |
 | SpecSmith | TypeScript |
@@ -71,7 +73,7 @@ Stack tiap proyek disesuaikan dengan topiknya, antara lain:
 | ContextSieve | Vue 3 |
 | ContractLab, TokenScope | JavaScript |
 
-Semua hasil akhirnya disajikan sebagai situs statis lewat GitHub Pages. Proyek dengan inti WebAssembly (SwarmDeck, ReplayForge) memuat berkas `.wasm` yang dikompilasi dari bahasa aslinya, jadi logika intinya tetap ditulis dalam Go atau C, bukan JavaScript.
+Semua hasil akhirnya disajikan sebagai situs statis lewat GitHub Pages. Proyek dengan inti WebAssembly (SkillSentry, SwarmDeck, ReplayForge) memuat berkas `.wasm` yang dikompilasi dari bahasa aslinya, jadi logika intinya tetap ditulis dalam Rust, Go, atau C, bukan JavaScript.
 
 ## FAQ dan pemecahan masalah
 
